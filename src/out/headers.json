@@ -1,0 +1,8 @@
+{
+ "Content-Security-Policy": "default-src 'self'; script-src 'sha256-Qvn3vvDy4q5MXJaf9FidfQxZaWhxg1TIf7Q/K+3g9us='; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action https://wa.me; frame-ancestors 'none'",
+ "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+ "X-Content-Type-Options": "nosniff",
+ "Referrer-Policy": "strict-origin-when-cross-origin",
+ "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+ "X-Frame-Options": "DENY"
+}

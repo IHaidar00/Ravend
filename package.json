@@ -1,0 +1,13 @@
+{
+  "name": "ravend-website",
+  "private": true,
+  "type": "module",
+  "description": "RAVEND static website generator, checker and optional lead server (zero dependencies)",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "check": "node scripts/check_site.mjs . src/out/allowed-prices.json",
+    "test": "node --test test/",
+    "serve": "node src/server.mjs"
+  },
+  "engines": {"node": ">=18"}
+}

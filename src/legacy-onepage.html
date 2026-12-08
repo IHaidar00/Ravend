@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAVEND Legal</title>
+<meta name="description" content="RAVEND, jasa legal dan administrasi bisnis: NIB, NPWP, pendirian PT dan CV, sertifikasi produk, perubahan data perusahaan, dan perizinan proyek.">
+<meta name="theme-color" content="#101217">
+<link rel="icon" href="assets/ravend-mascot.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+/* VOICE  a proper service firm page: every section answers one question a customer asks before paying
+   IDEA   structure follows the user's reference (hivefive.co.id): reasons, catalogue, what you get, comparison, steps, documents, FAQ, CTA band
+   PICTURE full-bleed photo hero; one photo per service; photo CTA band
+   COLOUR near-black ground, charcoal cards, navy from the logo, periwinkle highlight words, white ink
+   TYPE   Bebas Neue for the logo and hero only; Montserrat everywhere else, sentence case titles
+   LAYOUT centred section titles with one highlighted word, 1180px content, cards in grids, table and FAQ in one column */
+:root{--display:'Bebas Neue',Impact,'Arial Narrow',sans-serif;--text:'Montserrat',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;--bg:#101217;--bg2:#0c0e12;--card:#1a1d24;--card2:#22262f;--navy:#1f2b5a;--navy2:#2c3d7c;--peri:#a9b8ee;--ink:#fff;--muted:rgba(255,255,255,.66);--dim:rgba(255,255,255,.45);--line:rgba(255,255,255,.1)}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:var(--text);font-size:15px;line-height:1.65;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.pad{padding-left:max(4vw,20px);padding-right:max(4vw,20px)}
+.wrap{max-width:1180px;margin:0 auto}
+.sec{padding-top:clamp(64px,8vw,100px);padding-bottom:clamp(64px,8vw,100px)}
+.alt{background:var(--bg2)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--peri);outline-offset:3px}
+/* titles */
+.title{text-align:center;max-width:760px;margin:0 auto 44px}
+.title h2{font-size:clamp(26px,3.4vw,38px);font-weight:700;line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
+.title h2 span,.hl{color:var(--peri)}
+.title p{color:var(--muted);margin-top:14px;font-size:15px}
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;gap:24px;height:70px;background:linear-gradient(180deg,rgba(10,12,16,.75),transparent);transition:background .3s,box-shadow .3s}
+header.scrolled{background:rgba(12,14,18,.97);box-shadow:0 2px 20px rgba(0,0,0,.35)}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-size:32px;letter-spacing:3px;text-decoration:none;line-height:1}
+.logo img{width:40px}
+.main-nav{display:flex;gap:26px}
+.main-nav a{font-size:14px;font-weight:600;text-decoration:none;opacity:.85;transition:opacity .2s}
+.main-nav a:hover{opacity:1}
+.hdr-r{display:flex;align-items:center;gap:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 26px;border-radius:8px;font-family:var(--text);font-size:14px;font-weight:700;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s,color .2s,transform .2s,border-color .2s}
+.btn-w{background:#fff;color:#101217}
+.btn-w:hover{background:var(--peri);transform:translateY(-2px)}
+.btn-o{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-o:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+header .btn{padding:9px 16px;font-size:13px}
+.menu{display:none;width:42px;height:42px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);background:none;cursor:pointer;flex-direction:column;justify-content:center}
+.menu span{display:block;width:16px;height:2px;margin:3px auto;background:#fff;border-radius:2px}
+/* hero */
+#home{position:relative;min-height:min(100svh,820px);padding-top:110px;display:flex;align-items:flex-end;overflow:hidden;background:linear-gradient(135deg,#1f2b5a,#101217 70%)}
+.hero-bg{position:absolute;inset:0;background-position:center;background-size:cover}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,12,16,.82) 0%,rgba(10,12,16,.4) 58%,rgba(10,12,16,.12) 100%),linear-gradient(180deg,rgba(10,12,16,.2) 0%,rgba(10,12,16,0) 40%,rgba(16,18,23,1) 100%)}
+.hero-content{position:relative;z-index:2;padding-bottom:clamp(48px,7vw,76px);max-width:760px}
+.hero-tag{display:inline-block;background:var(--navy2);font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:6px 14px;border-radius:4px;margin-bottom:18px}
+.hero-content h1{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(52px,8.4vw,98px);line-height:.94;letter-spacing:2px;text-shadow:0 4px 18px rgba(0,0,0,.35);margin-bottom:18px}
+.hero-content p{color:rgba(255,255,255,.86);font-size:16px;max-width:520px;margin-bottom:20px}
+.checks{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:28px;font-size:14px;font-weight:600}
+.checks li{display:flex;align-items:center;gap:8px}
+.checks i{color:var(--peri)}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+/* reasons */
+.reasons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.reason{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 28px;display:flex;gap:18px}
+.reason .ico{width:48px;height:48px;border-radius:12px;background:var(--navy);display:grid;place-items:center;font-size:19px;color:var(--peri);flex:none}
+.reason h3{font-size:18px;font-weight:700;margin-bottom:6px;line-height:1.3}
+.reason p{color:var(--muted);font-size:14px}
+/* catalogue */
+#kategori{position:sticky;top:70px;z-index:40;background:var(--bg);padding:14px 0;margin-bottom:28px;display:flex;gap:10px;justify-content:safe center;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line)}
+.cat-btn{flex:none;padding:10px 22px;border-radius:30px;border:1.5px solid rgba(255,255,255,.15);background:transparent;color:var(--muted);font-family:var(--text);font-size:13px;font-weight:700;cursor:pointer;transition:all .25s}
+.cat-btn:hover,.cat-btn.active{background:#fff;border-color:#fff;color:#101217}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 24px 24px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.card:hover{border-color:rgba(169,184,238,.45);transform:translateY(-4px)}
+.card[hidden]{display:none}
+.ch{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;min-height:24px}
+.cat-label{font-size:11.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--dim)}
+.badge{background:var(--navy);color:var(--peri);font-size:10.5px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:5px 10px;border-radius:4px;white-space:nowrap}
+.card h3{font-size:22px;font-weight:700;line-height:1.25;margin-bottom:6px}
+.desc{font-size:13.5px;color:var(--muted);margin-bottom:18px}
+.pr{margin-bottom:18px}
+.pr small{display:block;font-size:12px;font-weight:600;color:var(--dim);margin-bottom:2px}
+.pr b{font-size:28px;font-weight:800;color:var(--peri);white-space:nowrap;line-height:1.15;letter-spacing:-.01em}
+.pr b.sk{font-size:21px;white-space:normal}
+.pr em{font-style:normal;font-size:13px;font-weight:600;color:var(--muted);margin-left:6px}
+.rule{height:1px;background:var(--line);margin-bottom:16px}
+.chk{list-style:none;margin-bottom:14px;display:grid;gap:9px}
+.chk li{display:flex;gap:10px;font-size:13.5px;color:rgba(255,255,255,.85)}
+.chk i{color:var(--peri);margin-top:3px}
+.note{font-size:12.5px;font-style:italic;color:var(--muted);margin-bottom:18px}
+.order{margin-top:auto;display:flex;justify-content:center;align-items:center;gap:8px;width:100%;background:#fff;color:#101217;padding:12px 16px;border-radius:8px;font-size:14px;font-weight:700;text-decoration:none;transition:background .2s}
+.order:hover{background:var(--peri)}
+.fine{text-align:center;color:var(--dim);font-size:13px;margin-top:26px}
+/* what you get */
+.gets{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-bottom:56px}
+.get{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 20px}
+.get i{font-size:20px;color:var(--peri);margin-bottom:14px;display:block}
+.get h3{font-size:16px;font-weight:700;margin-bottom:6px;line-height:1.3}
+.get p{font-size:13px;color:var(--muted)}
+.sub{font-size:clamp(20px,2.4vw,26px);font-weight:700;text-align:center;margin-bottom:10px}
+.subp{text-align:center;color:var(--muted);max-width:680px;margin:0 auto 26px;font-size:14.5px}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:15px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{background:var(--navy);font-size:14px;font-weight:700}
+thead th small{display:block;font-weight:500;color:var(--peri);font-size:12px}
+tbody th{font-weight:700;color:var(--muted);width:17%;font-size:13px}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+td b{white-space:nowrap}
+.after{color:var(--muted);font-size:13.5px;margin-top:16px;text-align:center}
+.center{text-align:center;margin-top:28px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none}
+.step{border-radius:18px;padding:26px 24px 28px;background:var(--card2);border:1px solid var(--line)}
+.step.hi{background:var(--navy2);border-color:var(--navy2)}
+.step .n{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.12);font-weight:800;margin-bottom:16px}
+.step.hi .n{background:#fff;color:var(--navy)}
+.step h3{font-size:18px;font-weight:700;margin-bottom:8px}
+.step p{font-size:14px;color:rgba(255,255,255,.75)}
+/* documents */
+.docs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.doc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.doc h3{font-size:17px;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.doc h3 i{color:var(--peri)}
+.doc ul{list-style:none}
+.doc li{display:flex;gap:10px;font-size:14px;color:var(--muted);padding:6px 0;border-top:1px solid var(--line)}
+.doc li:first-child{border-top:0}
+.doc li i{color:var(--peri);font-size:12px;margin-top:6px}
+/* faq */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px}
+summary{list-style:none;cursor:pointer;padding:18px 22px;font-weight:700;font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;font-weight:500;color:var(--peri);flex:none;line-height:1}
+details[open] summary::after{content:"\2212"}
+details .ans{padding:0 22px 20px;color:var(--muted);font-size:14.5px}
+details .ans ul{margin:8px 0 0 18px}
+/* cta band */
+#kontak{position:relative;overflow:hidden;padding-top:clamp(70px,9vw,110px);padding-bottom:clamp(70px,9vw,110px);background:linear-gradient(120deg,#1f2b5a,#141a33 70%)}
+.cta{position:relative}
+.cta h2{font-size:clamp(28px,3.6vw,40px);font-weight:700;line-height:1.2;margin-bottom:12px}
+.cta p{color:rgba(255,255,255,.8);max-width:560px;margin-bottom:26px}
+.wa-row{display:flex;flex-wrap:wrap;gap:12px}
+.wa-row a{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#101217;padding:12px 20px;border-radius:30px;font-weight:700;font-size:14px;text-decoration:none;transition:background .2s}
+.wa-row a:hover{background:var(--peri)}
+.wa-row a.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.wa-row a.ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+/* footer */
+footer{background:#0b0d11;color:rgba(255,255,255,.55);padding-top:60px;padding-bottom:96px}
+.footer-top{display:grid;grid-template-columns:1.6fr 1fr 1.2fr 1.3fr;gap:44px;margin-bottom:44px}
+.footer-logo{display:flex;align-items:center;gap:12px;font-family:var(--display);font-size:38px;letter-spacing:4px;color:#fff;line-height:1;margin-bottom:14px}
+.footer-logo img{width:48px}
+.footer-desc{font-size:13.5px;line-height:1.8;max-width:320px;margin-bottom:22px}
+.social{display:flex;gap:12px}
+.social a{width:38px;height:38px;border-radius:50%;background:var(--navy);display:grid;place-items:center;font-size:15px;color:#fff;text-decoration:none;transition:background .2s}
+.social a:hover{background:var(--navy2)}
+.fcol h4{font-size:14px;font-weight:700;color:var(--peri);margin-bottom:16px}
+.fcol ul{list-style:none}
+.fcol li{margin-bottom:10px;font-size:14px}
+.fcol a{color:rgba(255,255,255,.75);text-decoration:none;transition:color .2s}
+.fcol a:hover{color:#fff}
+.fcol i{width:18px;color:var(--peri)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:22px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12.5px}
+/* floating whatsapp */
+.float{position:fixed;right:20px;bottom:20px;z-index:80;display:flex;align-items:center;gap:10px;text-decoration:none}
+.float span{background:#fff;color:#101217;border-radius:8px;padding:8px 12px;font-size:12px;line-height:1.3;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.float span b{display:block;font-size:13px}
+.float{transition:opacity .25s}
+.float.hide{opacity:0;pointer-events:none}
+.float i{width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:28px;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+@media(max-width:1060px){.gets{grid-template-columns:repeat(3,minmax(0,1fr))}.docs{grid-template-columns:minmax(0,1fr)}.footer-top{grid-template-columns:1fr 1fr;gap:34px}}
+@media(max-width:900px){
+.main-nav{display:none}.menu{display:flex}
+header.open .main-nav{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;background:rgba(12,14,18,.98);padding:8px max(4vw,20px) 18px;border-bottom:1px solid var(--line)}
+header.open .main-nav a{padding:13px 0;font-size:15px}
+header.open{background:rgba(12,14,18,.98)}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+.reasons{grid-template-columns:minmax(0,1fr)}
+#kategori{justify-content:flex-start}
+}
+@media(max-width:640px){
+header .btn{display:none}
+.acts .btn{flex:1 1 100%}
+.gets{grid-template-columns:repeat(2,minmax(0,1fr))}
+.steps{grid-template-columns:minmax(0,1fr)}
+.footer-top{grid-template-columns:minmax(0,1fr)}
+.foot-row{flex-wrap:wrap}
+.float span{display:none}
+.reason{padding:22px}
+/* stacked comparison table */
+.tbl-wrap{border:0;overflow:visible}
+table,tbody,tr,th,td{display:block}
+thead{display:none}
+tbody tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;padding:6px 0}
+tbody th{width:auto;color:#fff;font-size:14px;padding:12px 16px 6px;border:0}
+tbody td{border:0;padding:6px 16px 10px;display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:10px}
+tbody td::before{content:attr(data-l);font-weight:700;color:var(--peri);font-size:12.5px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.card:hover,.btn{transition:none;transform:none}}
+</style>
+</head>
+<body>
+
+<header id="hdr" class="pad">
+ <a href="#home" class="logo"><img src="assets/ravend-mascot.png" alt="">RAVEND</a>
+ <nav class="main-nav" id="nav">
+  <a href="#home">Beranda</a><a href="#layanan">Layanan &amp; harga</a><a href="#pendirian">Pendirian usaha</a><a href="#cara">Cara pesan</a><a href="#faq">FAQ</a><a href="#kontak">Kontak</a>
+ </nav>
+ <div class="hdr-r">
+  <a class="btn btn-w" href="https://wa.me/6281325732195?text=Halo%20RAVEND%2C%20saya%20mau%20konsultasi"><i class="fa-brands fa-whatsapp"></i>Konsultasi</a>
+  <button class="menu" id="menu" aria-label="Buka menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+<section id="home" class="pad">
+ <div class="hero-bg" id="heroBg"></div>
+ <div class="wrap" style="width:100%">
+  <div class="hero-content">
+   <span class="hero-tag">Jasa legal &amp; administrasi bisnis</span>
+   <h1>Legalitas usaha,<br>diurus sampai<br>selesai</h1>
+   <p>NIB, NPWP, pendirian PT dan CV, sertifikasi produk, perubahan data perusahaan, sampai perizinan proyek, dalam satu kontak.</p>
+   <ul class="checks">
+    <li><i class="fa-solid fa-circle-check"></i>Konsultasi gratis</li>
+    <li><i class="fa-solid fa-circle-check"></i>Akta bersama notaris partner</li>
+    <li><i class="fa-solid fa-circle-check"></i>Harga mulai Rp250.000</li>
+   </ul>
+   <div class="acts">
+    <a class="btn btn-w" href="https://wa.me/6281325732195?text=Halo%20RAVEND%2C%20saya%20mau%20konsultasi"><i class="fa-brands fa-whatsapp"></i>Konsultasi gratis via WhatsApp</a>
+    <a class="btn btn-o" href="#layanan">Lihat layanan &amp; harga</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec pad" id="kenapa">
+ <div class="wrap">
+  <div class="title"><h2>Kenapa pelaku usaha memilih <span>RAVEND</span></h2></div>
+  <div class="reasons">
+   <div class="reason"><div class="ico"><i class="fa-solid fa-comments"></i></div><div><h3>Konsultasi <span class="hl">gratis</span></h3><p>Ceritakan usahamu lewat WhatsApp atau DM Instagram. Kami bantu cek izin dan dokumen yang kamu butuhkan, tanpa biaya.</p></div></div>
+   <div class="reason"><div class="ico"><i class="fa-solid fa-file-signature"></i></div><div><h3>Akta bersama <span class="hl">notaris partner</span></h3><p>Akta pendirian PT dan CV dibuat bersama notaris partner. Biaya pihak ketiga kami konfirmasi lebih dulu sebelum proses.</p></div></div>
+   <div class="reason"><div class="ico"><i class="fa-solid fa-tags"></i></div><div><h3>Daftar harga <span class="hl">terbuka</span></h3><p>Harga jasa setiap layanan tercantum di halaman ini, mulai dari Rp300.000 untuk NIB. Kamu tahu kisaran biayanya sebelum bertanya.</p></div></div>
+   <div class="reason"><div class="ico"><i class="fa-solid fa-layer-group"></i></div><div><h3>Satu kontak, <span class="hl">18 layanan</span></h3><p>Dari NIB dan NPWP, pendirian badan usaha, sertifikasi produk, perubahan data perusahaan, sampai perizinan proyek.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec pad alt" id="layanan">
+ <div class="wrap">
+  <div class="title"><h2>Layanan &amp; <span>daftar harga 2026</span></h2><p>Pilih kategori untuk menyaring. Setiap layanan bisa langsung dipesan lewat WhatsApp.</p></div>
+  <nav id="kategori" aria-label="Filter kategori layanan"></nav>
+  <div class="grid" id="grid"></div>
+  <p class="fine">Harga di atas adalah harga jasa RAVEND. Catatan biaya tambahan tertulis di kartu tiap kategori.</p>
+ </div>
+</section>
+
+<section class="sec pad" id="pendirian">
+ <div class="wrap">
+  <div class="title"><h2>Yang kamu dapat saat <span>mendirikan usaha</span></h2><p>Paket pendirian CV, PT Perorangan, dan PT di RAVEND mencakup:</p></div>
+  <div class="gets">
+   <div class="get"><i class="fa-solid fa-magnifying-glass"></i><h3>Cek nama usaha</h3><p>Nama yang kamu pilih dicek ketersediaannya lebih dulu.</p></div>
+   <div class="get"><i class="fa-solid fa-file-contract"></i><h3>Akta pendirian</h3><p>Disusun bersama notaris partner.</p></div>
+   <div class="get"><i class="fa-solid fa-building-columns"></i><h3>Pengesahan Kemenkumham</h3><p>Badan usaha disahkan dan terdaftar di Kemenkumham.</p></div>
+   <div class="get"><i class="fa-solid fa-id-card"></i><h3>NPWP badan</h3><p>Nomor pajak atas nama badan usaha.</p></div>
+   <div class="get"><i class="fa-solid fa-certificate"></i><h3>NIB</h3><p>Nomor Induk Berusaha dari sistem OSS.</p></div>
+  </div>
+
+  <h3 class="sub">CV, PT Perorangan, atau PT?</h3>
+  <p class="subp">Ketiganya sah untuk menjalankan usaha, tetapi berbeda di jumlah pendiri, status hukum, dan tanggung jawab pemilik. Perbandingan singkatnya:</p>
+  <div class="tbl-wrap">
+   <table>
+    <thead><tr><th>Aspek</th><th>PT Perorangan</th><th>CV</th><th>PT</th></tr></thead>
+    <tbody>
+     <tr><th>Pendiri</th><td data-l="PT Perorangan">Satu orang WNI, untuk usaha mikro dan kecil</td><td data-l="CV">Dua orang atau lebih: sekutu aktif dan sekutu pasif</td><td data-l="PT">Minimal dua orang pendiri</td></tr>
+     <tr><th>Status hukum</th><td data-l="PT Perorangan">Badan hukum</td><td data-l="CV">Bukan badan hukum</td><td data-l="PT">Badan hukum</td></tr>
+     <tr><th>Tanggung jawab</th><td data-l="PT Perorangan">Terbatas sebesar saham, seperti PT</td><td data-l="CV">Sekutu aktif menanggung sampai harta pribadi; sekutu pasif sebatas modalnya</td><td data-l="PT">Pemegang saham terbatas sebesar sahamnya</td></tr>
+     <tr><th>Dasar pendirian</th><td data-l="PT Perorangan">Akta bersama notaris partner, didaftarkan ke Kemenkumham</td><td data-l="CV">Akta notaris</td><td data-l="PT">Akta notaris, disahkan lewat sistem AHU</td></tr>
+     <tr><th>Cocok untuk</th><td data-l="PT Perorangan">Usaha mikro dan kecil yang dipegang sendiri</td><td data-l="CV">Usaha bersama partner dengan peran yang jelas</td><td data-l="PT">Bisnis yang ingin tumbuh bersama investor; wajib untuk penanaman modal asing</td></tr>
+     <tr><th>Harga RAVEND</th><td data-l="PT Perorangan">mulai <b>Rp1,4 juta</b></td><td data-l="CV">mulai <b>Rp2,5 juta</b></td><td data-l="PT">mulai <b>Rp4,5 juta</b></td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="after">PT Perorangan wajib diubah menjadi PT biasa jika pemegang sahamnya lebih dari satu atau usahanya tidak lagi memenuhi kriteria mikro dan kecil. Untuk PT, modal dasar ditentukan oleh pendiri (tidak ada lagi minimal Rp50 juta) dan minimal 25% harus disetor.</p>
+  <div class="center"><a class="btn btn-w" href="https://wa.me/6281325732195?text=Halo%20RAVEND%2C%20saya%20mau%20tanya%20pendirian%20usaha"><i class="fa-brands fa-whatsapp"></i>Tanya badan usaha yang cocok</a></div>
+ </div>
+</section>
+
+<section class="sec pad alt" id="cara">
+ <div class="wrap">
+  <div class="title"><h2>Proses pemesanan dalam <span>4 langkah</span></h2></div>
+  <ol class="steps">
+   <li class="step"><div class="n">1</div><h3>Konsultasi</h3><p>Ceritakan jenis usaha dan izin yang kamu butuhkan lewat WhatsApp atau DM Instagram.</p></li>
+   <li class="step"><div class="n">2</div><h3>Kirim dokumen</h3><p>Kirim dokumen sesuai daftar kebutuhan yang kami berikan.</p></li>
+   <li class="step hi"><div class="n">3</div><h3>Proses pengurusan</h3><p>Kami mengurus pengajuannya ke instansi terkait, termasuk bersama notaris partner untuk akta.</p></li>
+   <li class="step hi"><div class="n">4</div><h3>Dokumen selesai</h3><p>Dokumen yang sudah terbit kami serahkan kepadamu.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="sec pad" id="dokumen">
+ <div class="wrap">
+  <div class="title"><h2>Dokumen yang perlu <span>disiapkan</span></h2><p>Gambaran umumnya. Daftar lengkap untuk kasusmu kami kirim saat konsultasi.</p></div>
+  <div class="docs">
+   <div class="doc"><h3><i class="fa-solid fa-id-card-clip"></i>NIB perorangan</h3><ul>
+    <li><i class="fa-solid fa-check"></i>NIK sesuai e-KTP</li>
+    <li><i class="fa-solid fa-check"></i>Email dan nomor HP aktif untuk verifikasi</li>
+    <li><i class="fa-solid fa-check"></i>Nama usaha, alamat lokasi usaha, dan perkiraan modal</li>
+    <li><i class="fa-solid fa-check"></i>Bidang usaha (KBLI) yang sesuai kegiatanmu</li></ul></div>
+   <div class="doc"><h3><i class="fa-solid fa-building"></i>Pendirian PT atau CV</h3><ul>
+    <li><i class="fa-solid fa-check"></i>Identitas (KTP) setiap pendiri</li>
+    <li><i class="fa-solid fa-check"></i>Beberapa pilihan nama usaha</li>
+    <li><i class="fa-solid fa-check"></i>Alamat kedudukan usaha</li>
+    <li><i class="fa-solid fa-check"></i>Bidang usaha (KBLI), modal, dan susunan pengurus</li></ul></div>
+   <div class="doc"><h3><i class="fa-solid fa-jar"></i>Sertifikasi produk pangan</h3><ul>
+    <li><i class="fa-solid fa-check"></i>NIB terlebih dahulu, sebagai salah satu syarat pertama halal dan SPP-IRT</li>
+    <li><i class="fa-solid fa-check"></i>Data produk dan bahan yang dipakai</li>
+    <li><i class="fa-solid fa-check"></i>SPP-IRT untuk pangan olahan rumahan; produk berisiko tinggi seperti susu, daging olahan, dan makanan kaleng memerlukan izin BPOM</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec pad alt" id="faq">
+ <div class="wrap">
+  <div class="title"><h2>Pertanyaan yang <span>sering ditanyakan</span></h2></div>
+  <div class="faq">
+   <details open><summary>Berapa biaya jasa RAVEND?</summary><div class="ans">Harga jasa mulai dari Rp300.000 untuk NIB. Beberapa contoh:<ul><li>Paket NIB + NPWP: Rp500.000</li><li>PT Perorangan: mulai Rp1,4 juta</li><li>CV: mulai Rp2,5 juta</li><li>PT: mulai Rp4,5 juta</li></ul>Daftar lengkapnya ada di bagian Layanan &amp; harga.</div></details>
+   <details><summary>Apakah konsultasinya gratis?</summary><div class="ans">Ya. Kamu bisa bertanya lewat WhatsApp atau DM Instagram tanpa biaya, sebelum memutuskan memesan.</div></details>
+   <details><summary>Apakah harganya sudah termasuk biaya pihak ketiga?</summary><div class="ans">Untuk pendirian usaha, akta dibuat bersama notaris partner dan biaya pihak ketiga dikonfirmasi terlebih dahulu. Untuk perizinan proyek (PBG, SLF, UKL-UPL, Andalalin), retribusi dan biaya tenaga ahli dihitung terpisah.</div></details>
+   <details><summary>Harga sertifikasi produk dihitung per apa?</summary><div class="ans">Per produk. Sertifikat Halal dan Izin Edar BPOM mulai Rp500.000 per produk, SPP-IRT mulai Rp350.000 per produk.</div></details>
+   <details><summary>Saya mau buka usaha sendiri. Pilih PT Perorangan atau PT?</summary><div class="ans">PT Perorangan bisa didirikan satu orang WNI untuk usaha mikro dan kecil. Jika nanti ada pemegang saham kedua atau usahanya tidak lagi termasuk mikro dan kecil, statusnya wajib diubah menjadi PT biasa. Ceritakan rencana usahamu, kami bantu pilihkan.</div></details>
+   <details><summary>Apakah modal PT harus Rp50 juta?</summary><div class="ans">Tidak lagi. Sejak UU Cipta Kerja, modal dasar PT ditentukan oleh para pendiri. Minimal 25% dari modal dasar harus disetor.</div></details>
+   <details><summary>KBLI sudah berganti ke KBLI 2025. Apakah izin lama saya masih berlaku?</summary><div class="ans">Izin yang terbit sebelum KBLI 2025 tetap berlaku. Sebagian besar kode pindah otomatis di sistem, tetapi tidak semua. Jika maksud dan tujuan di akta perlu disesuaikan, perubahannya lewat akta perubahan di notaris. RAVEND membantu cek dan mendampingi perubahan KBLI.</div></details>
+   <details><summary>Apakah produk makanan UMKM wajib bersertifikat halal?</summary><div class="ans">Ya. Kewajiban sertifikat halal untuk produk makanan dan minuman usaha mikro dan kecil berlaku penuh sejak 18 Oktober 2026. Salah satu syarat pertamanya adalah NIB.</div></details>
+  </div>
+ </div>
+</section>
+
+<section id="kontak" class="pad">
+ <div class="wrap cta">
+  <h2>Mulai urus legalitas usahamu hari ini</h2>
+  <p>Konsultasi gratis. Hubungi kami lewat WhatsApp, Instagram, atau email.</p>
+  <div class="wa-row">
+   <a href="https://wa.me/6281325732195?text=Halo%20RAVEND%2C%20saya%20mau%20konsultasi"><i class="fa-brands fa-whatsapp"></i>0813-2573-2195</a>
+   <a href="https://wa.me/6287825555503?text=Halo%20RAVEND%2C%20saya%20mau%20konsultasi"><i class="fa-brands fa-whatsapp"></i>0878-2555-5503</a>
+   <a class="ghost" href="https://www.instagram.com/ravend.legal/"><i class="fa-brands fa-instagram"></i>@ravend.legal</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="pad">
+ <div class="wrap">
+  <div class="footer-top">
+   <div>
+    <div class="footer-logo"><img src="assets/ravend-mascot.png" alt="">RAVEND</div>
+    <p class="footer-desc">Jasa legal &amp; administrasi bisnis. Membantu pelaku usaha mengurus izin dan legalitas, dari NIB sampai perizinan proyek.</p>
+    <div class="social">
+     <a href="https://www.instagram.com/ravend.legal/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+     <a href="https://wa.me/6281325732195" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+     <a href="mailto:ravend.legal@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+    </div>
+   </div>
+   <div class="fcol"><h4>Informasi</h4><ul><li><a href="#home">Beranda</a></li><li><a href="#pendirian">Pendirian usaha</a></li><li><a href="#cara">Cara pesan</a></li><li><a href="#dokumen">Dokumen</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+   <div class="fcol"><h4>Layanan</h4><ul id="fLayanan"></ul></div>
+   <div class="fcol"><h4>Kontak</h4><ul>
+    <li><a href="https://wa.me/6281325732195"><i class="fa-brands fa-whatsapp"></i>0813-2573-2195</a></li>
+    <li><a href="https://wa.me/6287825555503"><i class="fa-brands fa-whatsapp"></i>0878-2555-5503</a></li>
+    <li><a href="https://www.instagram.com/ravend.legal/"><i class="fa-brands fa-instagram"></i>@ravend.legal</a></li>
+    <li><a href="mailto:ravend.legal@gmail.com"><i class="fa-regular fa-envelope"></i>ravend.legal@gmail.com</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 RAVEND. All rights reserved.</span><span>Jasa legal &amp; administrasi bisnis</span></div>
+ </div>
+</footer>
+
+<a class="float" href="https://wa.me/6281325732195?text=Halo%20RAVEND%2C%20saya%20butuh%20bantuan" aria-label="Chat WhatsApp RAVEND"><span>Butuh bantuan?<b>Chat sekarang</b></span><i class="fa-brands fa-whatsapp"></i></a>
+
+<script>
+{
+/* categories (pills + footer) and every service as its own card, prices from the RAVEND price list 2026 */
+const C=[
+ {id:'basic',t:'Basic'},
+ {id:'pendirian',t:'Pendirian perusahaan',inc:['Cek nama + akta','Pengesahan Kemenkumham','NPWP badan dan NIB'],note:'Akta dibuat bersama notaris partner. Biaya pihak ketiga dikonfirmasi terlebih dahulu.'},
+ {id:'produk',t:'Sertifikasi produk'},
+ {id:'perusahaan',t:'Paket perusahaan'},
+ {id:'proyek',t:'Perizinan proyek',note:'Retribusi dan biaya tenaga ahli terpisah.'}
+];
+const S=[
+ {c:'basic',id:'nib',n:'NIB',ph:'NIB',d:'Nomor Induk Berusaha, identitas pelaku usaha yang terbit lewat OSS.',p:'Rp300.000',f:1},
+ {c:'basic',id:'npwp-pribadi',n:'NPWP Pribadi',ph:'NPWP',d:'Nomor Pokok Wajib Pajak untuk orang pribadi.',p:'Rp300.000'},
+ {c:'basic',id:'npwp-badan',n:'NPWP Badan',ph:'NPWP Badan',d:'Nomor Pokok Wajib Pajak untuk badan usaha.',p:'Rp250.000'},
+ {c:'basic',id:'nib-npwp',n:'Paket NIB + NPWP',ph:'NIB + NPWP',d:'NIB dan NPWP diurus sekaligus dalam satu paket.',p:'Rp500.000',b:'Paket'},
+ {c:'pendirian',id:'cv',n:'CV',ph:'CV',d:'Pendirian persekutuan komanditer (CV).',p:'Rp2,5 juta',f:1,b:'Notaris partner'},
+ {c:'pendirian',id:'pt-perorangan',n:'PT Perorangan',ph:'PT Perorangan',d:'PT yang didirikan oleh satu orang, untuk usaha mikro dan kecil.',p:'Rp1,4 juta',f:1},
+ {c:'pendirian',id:'pt',n:'PT',ph:'PT',d:'Pendirian perseroan terbatas.',p:'Rp4,5 juta',f:1,b:'Notaris partner'},
+ {c:'produk',id:'halal',n:'Sertifikat Halal',ph:'Halal',d:'Pendampingan pengurusan sertifikat halal produk.',p:'Rp500.000',f:1,u:'per produk',b:'Per produk'},
+ {c:'produk',id:'bpom',n:'Izin Edar BPOM',ph:'BPOM',d:'Pendampingan pengurusan nomor izin edar BPOM.',p:'Rp500.000',f:1,u:'per produk',b:'Per produk'},
+ {c:'produk',id:'spp-irt',n:'SPP-IRT',ph:'SPP-IRT',d:'Izin produksi pangan olahan industri rumah tangga.',p:'Rp350.000',f:1,u:'per produk',b:'Per produk'},
+ {c:'perusahaan',id:'kbli',n:'Perubahan KBLI',ph:'KBLI',d:'Menambah atau mengubah kode bidang usaha (KBLI) perusahaan.',p:'Rp3,9 juta',f:1},
+ {c:'perusahaan',id:'data-perusahaan',n:'Perubahan data perusahaan',ph:'Data perusahaan',d:'Pembaruan data perusahaan yang sudah terdaftar.',p:'Rp2,5 juta',f:1},
+ {c:'perusahaan',id:'perubahan-lain',n:'Perubahan lainnya',ph:'Perubahan lain',d:'Perubahan lain pada dokumen perusahaan.',p:'Rp2,5 juta',f:1},
+ {c:'perusahaan',id:'rups',n:'RUPS Tahunan PT',ph:'RUPS',d:'Rapat Umum Pemegang Saham tahunan untuk PT.',p:'Rp1,75 juta',f:1},
+ {c:'proyek',id:'pbg',n:'PBG',ph:'PBG',d:'Persetujuan Bangunan Gedung.'},
+ {c:'proyek',id:'slf',n:'SLF',ph:'SLF',d:'Sertifikat Laik Fungsi bangunan.'},
+ {c:'proyek',id:'ukl-upl',n:'UKL-UPL',ph:'UKL-UPL',d:'Dokumen pengelolaan dan pemantauan lingkungan.'},
+ {c:'proyek',id:'andalalin',n:'Andalalin',ph:'Andalalin',d:'Analisis dampak lalu lintas.'}
+];
+/* The only photo on the page: the hero, free under the Unsplash License (unsplash.com/license).
+   assets/hero.jpg is used when present, otherwise Unsplash's own CDN. */
+const U={hero:'photo-1450101499163-c8848c66ca85'};
+const cdn=(k,w=1000,h=750)=>`https://images.unsplash.com/${U[k]}?w=${w}${h?`&h=${h}&fit=crop`:''}&q=80&fm=jpg`;
+const $=id=>document.getElementById(id);
+/* load local first, then the CDN copy */
+const pick=(k,remote,done)=>{const a=new Image();a.onload=()=>done(a.src);a.onerror=()=>{const b=new Image();b.onload=()=>done(b.src);b.src=remote};a.src=`assets/${k}.jpg`};
+pick('hero',cdn('hero',1800,0),src=>{$('heroBg').style.backgroundImage=`url("${src}")`});
+const cat=id=>C.find(c=>c.id===id);
+const wa=t=>'https://wa.me/6281325732195?text='+encodeURIComponent(`Halo RAVEND, saya mau pesan ${t}`);
+/* pills */
+$('kategori').innerHTML=[{id:'all',t:'Semua'},...C].map((c,i)=>`<button class="cat-btn${i===0?' active':''}" data-c="${c.id}">${c.t}</button>`).join('');
+/* cards */
+const price=s=>s.p?`<div class="pr">${s.f?'<small>mulai dari</small>':'<small>harga</small>'}<b>${s.p}</b>${s.u?`<em>${s.u}</em>`:''}</div>`:'<div class="pr"><small>harga</small><b class="sk">Sesuai kebutuhan</b></div>';
+$('grid').innerHTML=S.map(s=>{const g=cat(s.c);return `<article class="card" data-c="${s.c}" id="${s.id}">
+ <div class="ch"><span class="cat-label">${g.t}</span>${s.b?`<span class="badge">${s.b}</span>`:''}</div>
+ <h3>${s.n}</h3><p class="desc">${s.d}</p>
+ ${price(s)}
+ <div class="rule"></div>
+ ${g.inc?`<ul class="chk">${g.inc.map(x=>`<li><i class="fa-regular fa-circle-check"></i>${x}</li>`).join('')}</ul>`:''}
+ ${g.note?`<p class="note">${g.note}</p>`:''}
+ <a class="order" href="${wa(s.n)}"><i class="fa-brands fa-whatsapp"></i> Pesan via WhatsApp</a>
+</article>`}).join('');
+/* filter */
+const filter=c=>{
+ document.querySelectorAll('.cat-btn').forEach(x=>x.classList.toggle('active',x.dataset.c===c));
+ document.querySelectorAll('.card').forEach(el=>el.hidden=!(c==='all'||el.dataset.c===c));
+};
+const goList=()=>{const y=$('grid').getBoundingClientRect().top+scrollY-(hdr.offsetHeight+$('kategori').offsetHeight+12);scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+$('kategori').addEventListener('click',e=>{const b=e.target.closest('.cat-btn');if(!b)return;filter(b.dataset.c);goList()});
+$('fLayanan').innerHTML=C.map(c=>`<li><a href="#layanan" data-c="${c.id}">${c.t}</a></li>`).join('');
+$('fLayanan').addEventListener('click',e=>{const a=e.target.closest('a');if(a)filter(a.dataset.c)});
+/* floating WhatsApp: hidden on phones while the card grid or the contact band (both have their own buttons) is on screen */
+const fl=document.querySelector('.float'),seen=new Set();
+const flObs=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));fl.classList.toggle('hide',innerWidth<=640&&seen.size>0)});
+flObs.observe($('grid'));flObs.observe($('kontak'));
+addEventListener('resize',()=>fl.classList.toggle('hide',innerWidth<=640&&seen.size>0),{passive:true});
+/* header */
+const hdr=$('hdr'),menu=$('menu');
+const onScroll=()=>hdr.classList.toggle('scrolled',scrollY>40);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+menu.addEventListener('click',()=>{const o=hdr.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+$('nav').addEventListener('click',e=>{if(e.target.closest('a')){hdr.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
+}
+</script>
+</body>
+</html>
